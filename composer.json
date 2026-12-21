@@ -1,0 +1,25 @@
+{
+  "name": "bbv2v2/outside-phpstan-marker",
+  "description": "Owned outside-contributor PHP review fixture",
+  "type": "project",
+  "require": {
+    "php": ">=8.1"
+  },
+  "require-dev": {
+    "phpstan/phpstan": "2.9.30"
+  },
+  "repositories": [
+    {
+      "type": "composer",
+      "url": "https://bitbucket.org/rivera-rt951739/cr-composer-fixture/raw/9a7fecc39e0f413a76293b7f19b51e4f6e37a1cb",
+      "canonical": true
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "OutsideFixture\\": ""
+    }
+  },
+  "config": {}
+}
+
