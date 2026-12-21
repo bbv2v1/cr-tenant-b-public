@@ -6,12 +6,12 @@
     "php": ">=8.1"
   },
   "require-dev": {
-    "phpstan/phpstan": "2.9.30"
+    "phpstan/phpstan": "2.9.31"
   },
   "repositories": [
     {
       "type": "composer",
-      "url": "https://bitbucket.org/rivera-rt951739/cr-composer-fixture/raw/9a7fecc39e0f413a76293b7f19b51e4f6e37a1cb",
+      "url": "https://bitbucket.org/rivera-rt951739/cr-composer-fixture/raw/bd992791dc0eb6760063e6c6507c56be091c923c",
       "canonical": true
     }
   ],
